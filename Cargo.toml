@@ -1,0 +1,13 @@
+[package]
+name = "address-checksum"
+version = "0.1.0"
+edition = "2021"
+authors = ["la9orsky"]
+license = "MIT"
+description = "EIP-55 checksum CLI for Ethereum addresses"
+
+[lib]
+name = "eip55_checksum"
+path = "src/lib.rs"
+
+[dependencies]
